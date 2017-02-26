@@ -1,6 +1,6 @@
 ## CAD features
--loft
--sweep
+-loft. 
+-sweep. 
 -revolve
 -fillet
 -chamfer
