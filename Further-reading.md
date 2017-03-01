@@ -1,5 +1,0 @@
-## Projects
-
-## Papers
-
-## Blog posts
