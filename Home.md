@@ -1,5 +1,25 @@
 Welcome to the dist wiki!
 
-## programmatic CAD vs. regular CAD
+# To Do
 
-## implicit surfaces vs. other representations
+## CAD features
+
+* loft
+* sweep
+* revolve
+* fillet
+* chamfer
+* hole
+* patch
+
+## General graphics
+
+* minkowski sum
+* convex hull
+
+## Cleanup
+
+* use matrices for transformations
+
+# Further Reading
+
